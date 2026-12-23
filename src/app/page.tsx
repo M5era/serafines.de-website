@@ -87,14 +87,14 @@ function SectionBanner({
   subtitle?: string;
 }) {
   return (
-    <div className="w-full bg-[#EE802F] py-14 md:py-20 px-6 min-h-[135px] flex items-center">
-      <div className="max-w-5xl mx-auto w-full">
-        <div className="text-white/80 text-lg md:text-xl font-bold tracking-widest uppercase mb-2">
+    <div className="w-full bg-[#EE802F] py-8 md:py-10 flex items-center">
+      <div className="max-w-5xl mx-auto w-full px-6">
+        <div className="text-white text-lg md:text-xl font-bold tracking-widest uppercase mb-2">
           {num}
         </div>
         <h2 className="text-2xl font-bold text-white">{title}</h2>
         {subtitle && (
-          <p className="text-white/80 mt-1 text-sm font-medium">{subtitle}</p>
+          <p className="text-white mt-1 text-sm font-medium">{subtitle}</p>
         )}
       </div>
     </div>

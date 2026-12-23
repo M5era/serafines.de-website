@@ -74,6 +74,20 @@ export default function Navbar() {
     };
   }, [open]);
 
+  // Arriving from another page with #section: jump there once the page has mounted.
+  useEffect(() => {
+    const id = window.location.hash.slice(1);
+    if (!id) return;
+    const timer = setTimeout(() => {
+      const el = document.getElementById(id);
+      const header = document.getElementById("main-header");
+      if (!el) return;
+      const top = el.getBoundingClientRect().top + window.scrollY - (header?.offsetHeight ?? 0);
+      window.scrollTo({ top, behavior: "instant" });
+    }, 100);
+    return () => clearTimeout(timer);
+  }, [pathname]);
+
   const handleHashClick = (
     e: React.MouseEvent<HTMLAnchorElement>,
     href: string
@@ -114,7 +128,7 @@ export default function Navbar() {
 
   return (
     <header id="main-header" className="sticky top-0 z-50 bg-white border-b border-stone-200 shadow-sm">
-      <div className="max-w-7xl mx-auto px-6 h-16 md:h-20 flex items-center justify-between">
+      <div className="max-w-5xl mx-auto px-6 h-16 md:h-20 flex items-center justify-between">
         
         {/* Logo - Acts as Home */}
         <Link href="/" onClick={scrollToTop} className="flex-shrink-0">
@@ -123,7 +137,7 @@ export default function Navbar() {
             alt="Serafines Consult"
             width={240}
             height={72}
-            className="h-8 md:h-9 w-auto object-contain cursor-pointer"
+            className="h-10 md:h-12 w-auto -ml-4 object-contain cursor-pointer"
             priority
           />
         </Link>
