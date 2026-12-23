@@ -1,6 +1,12 @@
 {
   "name": "serafines-website",
   "compatibility_date": "2026-09-28",
+  "workers_dev": true,
+  "preview_urls": true,
+  "routes": [
+    { "pattern": "serafines.de", "custom_domain": true },
+    { "pattern": "www.serafines.de", "custom_domain": true }
+  ],
   "assets": {
     "directory": "./out",
     "not_found_handling": "404-page"
