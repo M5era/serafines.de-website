@@ -133,7 +133,7 @@ export default function Navbar() {
         {/* Logo - Acts as Home */}
         <Link href="/" onClick={scrollToTop} className="flex-shrink-0">
           <Image
-            src="/logo.jpeg"
+            src="/logo.png"
             alt="Serafines Consult"
             width={240}
             height={72}
@@ -153,9 +153,9 @@ export default function Navbar() {
                 key={link.href}
                 href={link.href}
                 onClick={(e) => handleHashClick(e, link.href)}
-                className={`flex items-center h-full relative transition-colors hover:text-[#EE802F] ${
+                className={`flex items-center h-full relative transition-colors hover:text-[#ED9235] ${
                   isActive
-                    ? "text-[#EE802F] after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-full after:h-[3px] after:bg-[#EE802F] after:rounded-t-sm"
+                    ? "text-[#ED9235] after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-full after:h-[3px] after:bg-[#ED9235] after:rounded-t-sm"
                     : "text-stone-700"
                 }`}
               >
@@ -189,7 +189,7 @@ export default function Navbar() {
                 key={link.href}
                 href={link.href}
                 onClick={(e) => handleHashClick(e, link.href)}
-                className={`text-base font-semibold ${isActive ? "text-[#EE802F]" : "text-stone-700"}`}
+                className={`text-base font-semibold ${isActive ? "text-[#ED9235]" : "text-stone-700"}`}
               >
                 {link.label}
               </a>

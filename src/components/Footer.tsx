@@ -4,7 +4,7 @@ export default function Footer() {
       <div className="max-w-5xl mx-auto px-6">
         <div className="flex flex-col md:flex-row justify-between gap-10 mb-10">
           <div>
-            <h4 className="text-[#7BC61E] font-bold mb-4 text-sm uppercase tracking-wide">
+            <h4 className="text-[#849F2E] font-bold mb-4 text-sm uppercase tracking-wide">
               Kontakt zu uns
             </h4>
             <div className="text-stone-300 text-sm leading-loose">
