@@ -19,7 +19,7 @@ export default function AgbsPage() {
       <p>{"8. Der Provisionsanspruch ist im Sinne von §652 Abs. 1 BGB mit Abschluss des wirksamen Hauptvertrags fällig."}</p>
       <p>{"9. Für die Bonität der vermittelten Vertragspartei wird durch die SERAFINES CONSULT nicht gehaftet."}</p>
       <p>{"10. Provisionen sind zzgl. gesetzlicher Umsatzsteuer zahlbar und werden beim Abschluss des Hauptvertrags (Kauf- oder Mietvertrag) fällig. Sie betragen, soweit nicht schriftlich anders vereinbart:"}</p>
-      <p>{"- bei Privatkunden: bei Verkäufen 3% vom Verkaufspreis (bezahlbar jeweils von Käufer und Verkäufer, derzeit jeweils 3,48%), bei Vermietungen 2 Monatskaltmieten (bezahlbar vom Vermieter, zzgl. derzeit 16% Mwst.)"}</p>
+      <p>{"- bei Privatkunden: bei Verkäufen 3% vom Verkaufspreis (bezahlbar jeweils von Käufer und Verkäufer, derzeit jeweils 3,57%), bei Vermietungen 2 Monatskaltmieten (bezahlbar vom Vermieter, zzgl. derzeit 19% Mwst.)"}</p>
       <p>{"- bei Gewerblichen Objekten/Kunden:"}</p>
       <p>{"- bei einer Laufzeit von unter 5 Jahren beträgt die Provision 2 Monatsmieten inkl. Nebenkosten"}</p>
       <p>{"- bei einer Laufzeit von mehr als 5 Jahren oder unbefristet beträgt die Provision 3 Monatsmieten inkl. Nebenkosten, zzgl. Mwst."}</p>
