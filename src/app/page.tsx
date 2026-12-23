@@ -3,6 +3,7 @@ import Image from "next/image";
 import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
 import ContactSection from "@/components/ContactSection";
+import Footer from "@/components/Footer";
 
 export const dynamic = "force-static";
 
@@ -17,31 +18,32 @@ export const metadata: Metadata = {
 const services = [
   {
     title: "Objektanalyse und Wertermittlung",
-    body: "Wir analysieren Ihre Immobilie hinsichtlich Standort, Zustand, Ausstattung und vieles mehr, um einen realistischen und marktgerechten Angebotspreis zu ermitteln.",
+    body: "Wir analysieren Ihre Immobilie hinsichtlich Standort, Zustand, Ausstattung und vieles mehr und beraten Sie hinsichtlich des aktuell zu erzielenden Bestpreises und machen Ihnen Vorschläge für weitere Optimierungen.",
     img: "/service-analyse.jpeg",
     imgLeft: false,
   },
   {
     title: "Verkauf und Vermietung",
-    body: "Verkauf und Vermietung von Grundstücken, Reihen-, Doppel-, Einzel- und Mehrfamilienhäusern sowie Gewerbeimmobilien — professionell und diskret.",
+    body: "Verkauf und Vermietung von Grundstücken, Reihen-, Doppel-, Einzel- und Mehrfamilienhäusern sowie Wohnungen oder Gewerbeimmobilien.",
     img: "/service-verkauf.jpeg",
     imgLeft: true,
   },
   {
     title: "Rundumservice für Sie als Eigentümer",
-    body: null,
+    body: "Auch wenn Sie als Eigentümer nicht vor Ort sind oder keine Zeit haben, kümmern wir uns um die Planung und Durchführung von",
+    after: "um das Objekt optimal zu präsentieren und den besten Preis für Sie erzielen zu können.",
     bullets: [
       "Homestaging",
       "Schönheitsreparaturen",
       "Umbauten",
-      "Behördengänge",
+      "Behördengänge, z.B. Grundbuchamt, Bauamt etc.",
     ],
     img: "/service-rundum.jpeg",
     imgLeft: false,
   },
   {
     title: "Beratung des Eigentümers",
-    body: "Begleitung und Beratung des Eigentümers bei der Interessentenauswahl sowie bei allen rechtlichen und administrativen Fragen rund um den Verkaufsprozess.",
+    body: "Begleitung und Beratung des Eigentümers bei der Interessentenauswahl und im Prozess bis zum Notartermin oder bis zur Mietvertragsunterzeichnung.",
     img: "/service-beratung.jpeg",
     imgLeft: true,
   },
@@ -50,32 +52,28 @@ const services = [
 const process = [
   {
     title: "Weiterempfehlung",
-    body: "Fast alle unsere Aufträge erhalten wir über Weiterempfehlung. Das ist der beste Beweis für die Qualität unserer Arbeit.",
+    body: "Fast alle unsere Aufträge erhalten wir über Weiterempfehlung.",
     img: "/how-empfehlung.jpeg",
   },
   {
     title: "Enge Zusammenarbeit",
-    body: "Besonders gute und enge Zusammenarbeit mit Eigentümern sowie allen am Prozess beteiligten Parteien.",
+    body: "Besonders gute und enge Zusammenarbeit mit Eigentümern beim Verkauf und der Vermietung von Objekten.",
     img: "/how-zusammenarbeit.jpeg",
   },
   {
     title: "Exzellentes Netzwerk",
-    body: "Beste Kontakte zu Investoren und eine langjährige Kundendatei ermöglichen uns eine schnelle und gezielte Vermarktung.",
+    body: 'Beste Kontakte zu Investoren und eine langjährige Kundendatei ermöglichen auch „Secret Sales“ ohne Insertionen.',
     img: "/how-netzwerk.jpeg",
   },
 ];
 
 const teamLeft = [
   "Inhabergeführtes Unternehmen",
-  "Langjährige Erfahrung",
-  "Hohe Qualifikation (BWL Studium/Promotion)",
+  "Langjährige Erfahrung in der Vermarktung von Wohn- und Gewerbeimmobilien und im Management von Gewerbeimmobilien",
+  "Hohe Qualifikation durch Betriebswirtschafts-Studium und Promotion",
 ];
 
-const teamRight = [
-  "Sensibilität & Diskretion",
-  "Persönliche Betreuung",
-  "Fundiertes Markt-Know-how",
-];
+const teamRight = ["Sensibilität, Menschenkenntnis und Diskretion"];
 
 // ─── Section Banner ───────────────────────────────────────────────────────────
 
@@ -172,6 +170,9 @@ export default function Page() {
                     ))}
                   </ul>
                 )}
+                {s.after && (
+                  <p className="text-stone-600 leading-relaxed mt-3">{s.after}</p>
+                )}
               </div>
             </div>
           ))}
@@ -213,7 +214,7 @@ export default function Page() {
         <SectionBanner
           num="03"
           title="Unser Team"
-          subtitle="Inhabergeführtes Unternehmen"
+          subtitle="Qualifikation und Erfahrung"
         />
         <div className="max-w-5xl mx-auto px-6 py-10">
           <div className="grid md:grid-cols-2 gap-8">
@@ -240,41 +241,7 @@ export default function Page() {
       {/* ─── KONTAKT ─── */}
       <ContactSection />
 
-      {/* ─── FOOTER ─── */}
-      <footer className="bg-black text-white pt-12 pb-6">
-        <div className="max-w-5xl mx-auto px-6">
-          <div className="flex flex-col md:flex-row justify-between gap-10 mb-10">
-            <div>
-              <h4 className="text-[#7BC61E] font-bold mb-4 text-sm uppercase tracking-wide">
-                Kontakt zu uns
-              </h4>
-              <div className="text-stone-300 text-sm leading-loose">
-                <p className="font-semibold text-white">Serafines Consult</p>
-                <p>Dr. Bettina Serafin, Geschäftsführerin</p>
-                <p>Pommernstr. 8, 82031 Grünwald, Germany</p>
-                <p>
-                  E-Mail{" "}
-                  <a
-                    href="mailto:info@serafines.de"
-                    className="hover:text-white transition-colors"
-                  >
-                    info@serafines.de
-                  </a>
-                </p>
-                <p>Mobil +49 (0)173 9647757</p>
-              </div>
-            </div>
-            <div className="text-stone-400 text-sm self-end">
-              Copyright © Alle Rechte vorbehalten.
-            </div>
-          </div>
-          <div className="border-t border-stone-800 pt-6 flex gap-6 text-xs text-stone-500">
-            <a href="/impressum" className="hover:text-white transition-colors">Impressum</a>
-            <a href="/agbs" className="hover:text-white transition-colors">AGBs</a>
-            <a href="/datenschutz" className="hover:text-white transition-colors">Datenschutz</a>
-          </div>
-        </div>
-      </footer>
+      <Footer />
     </div>
   );
 }
