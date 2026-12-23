@@ -5,9 +5,9 @@ export default function ContactSection() {
   return (
     <section id="kontakt" className="bg-white border-t border-stone-100">
       {/* Orange banner */}
-      <div className="w-full bg-[#EE802F] py-14 md:py-20 px-6 min-h-[135px] flex items-center">
-        <div className="max-w-5xl mx-auto w-full">
-          <div className="text-white/80 text-lg md:text-xl font-bold tracking-widest uppercase mb-2">
+      <div className="w-full bg-[#ED9235] py-8 md:py-10 flex items-center">
+        <div className="max-w-5xl mx-auto w-full px-6">
+          <div className="text-white text-lg md:text-xl font-bold tracking-widest uppercase mb-2">
             04
           </div>
           <h2 className="text-2xl font-bold text-white leading-tight">Ihr Kontakt<br/>zu uns</h2>
@@ -23,7 +23,7 @@ export default function ContactSection() {
             <h3 className="text-xl font-bold text-stone-800 mb-2">Serafines Consult</h3>
             
             <div className="flex items-start gap-4">
-              <MapPin className="w-5 h-5 text-[#EE802F] mt-1 flex-shrink-0" />
+              <MapPin className="w-5 h-5 text-[#ED9235] mt-1 flex-shrink-0" />
               <div className="leading-relaxed">
                 <p className="text-stone-800 font-medium pb-1">Büro Grünwald</p>
                 <p className="text-stone-600">Pommernstraße 8</p>
@@ -33,13 +33,13 @@ export default function ContactSection() {
             </div>
 
             <div className="flex items-center gap-4">
-              <Phone className="w-5 h-5 text-[#EE802F] flex-shrink-0" />
-              <p className="text-stone-800 font-medium">+49 (0) 173 964 7757</p>
+              <Phone className="w-5 h-5 text-[#ED9235] flex-shrink-0" />
+              <a href="tel:+491739647757" className="text-stone-800 font-medium">+49 (0) 173 964 7757</a>
             </div>
             
             <div className="flex items-center gap-4">
-              <Mail className="w-5 h-5 text-[#EE802F] flex-shrink-0" />
-              <p className="text-stone-800 font-medium">info@serafines.de</p>
+              <Mail className="w-5 h-5 text-[#ED9235] flex-shrink-0" />
+              <a href="mailto:info@serafines.de" className="text-stone-800 font-medium">info@serafines.de</a>
             </div>
           </div>
 
@@ -51,7 +51,7 @@ export default function ContactSection() {
             </p>
             <a
               href="mailto:info@serafines.de"
-              className="px-8 py-3 bg-[#EE802F] text-white text-sm font-semibold hover:bg-[#d66f20] active:scale-[0.98] transition-all duration-200 flex items-center gap-2 shadow-sm w-fit"
+              className="px-8 py-3 bg-[#941711] text-white text-sm font-semibold hover:bg-[#7A100C] active:scale-[0.98] transition-all duration-200 flex items-center gap-2 shadow-sm w-fit"
             >
               E-Mail verfassen <ArrowRight className="w-4 h-4" />
             </a>

@@ -87,14 +87,14 @@ function SectionBanner({
   subtitle?: string;
 }) {
   return (
-    <div className="w-full bg-[#EE802F] py-14 md:py-20 px-6 min-h-[135px] flex items-center">
-      <div className="max-w-5xl mx-auto w-full">
-        <div className="text-white/80 text-lg md:text-xl font-bold tracking-widest uppercase mb-2">
+    <div className="w-full bg-[#ED9235] py-8 md:py-10 flex items-center">
+      <div className="max-w-5xl mx-auto w-full px-6">
+        <div className="text-white text-lg md:text-xl font-bold tracking-widest uppercase mb-2">
           {num}
         </div>
         <h2 className="text-2xl font-bold text-white">{title}</h2>
         {subtitle && (
-          <p className="text-white/80 mt-1 text-sm font-medium">{subtitle}</p>
+          <p className="text-white mt-1 text-sm font-medium">{subtitle}</p>
         )}
       </div>
     </div>
@@ -122,7 +122,7 @@ export default function Page() {
         <div className="relative z-10 w-full max-w-5xl mx-auto px-6 pb-12">
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight max-w-2xl">
             Vermarktung von Wohn- und{" "}
-            <span className="text-[#EE802F]">Gewerbeimmobilien</span>
+            <span className="text-[#ED9235]">Gewerbeimmobilien</span>
           </h1>
         </div>
       </section>
@@ -164,7 +164,7 @@ export default function Page() {
                   <ul className="mt-2 space-y-2">
                     {s.bullets.map((b, j) => (
                       <li key={j} className="flex items-center gap-2 text-stone-600">
-                        <span className="w-1.5 h-1.5 rounded-full bg-[#EE802F] flex-shrink-0" />
+                        <span className="w-1.5 h-1.5 rounded-full bg-[#ED9235] flex-shrink-0" />
                         {b}
                       </li>
                     ))}
@@ -217,24 +217,14 @@ export default function Page() {
           subtitle="Qualifikation und Erfahrung"
         />
         <div className="max-w-5xl mx-auto px-6 py-10">
-          <div className="grid md:grid-cols-2 gap-8">
-            <ul className="space-y-3">
-              {teamLeft.map((item, i) => (
-                <li key={i} className="flex items-start gap-3 text-stone-700">
-                  <span className="mt-1.5 w-2 h-2 rounded-full bg-[#EE802F] flex-shrink-0" />
-                  <span>{item}</span>
-                </li>
-              ))}
-            </ul>
-            <ul className="space-y-4">
-              {teamRight.map((item, i) => (
-                <li key={i} className="flex items-start gap-3 text-stone-700">
-                  <span className="mt-1.5 w-2 h-2 rounded-full bg-[#EE802F] flex-shrink-0" />
-                  <span>{item}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
+          <ul className="space-y-3">
+            {[...teamLeft, ...teamRight].map((item) => (
+              <li key={item} className="flex items-start gap-3 text-stone-700">
+                <span className="mt-1.5 w-2 h-2 rounded-full bg-[#ED9235] flex-shrink-0" />
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 

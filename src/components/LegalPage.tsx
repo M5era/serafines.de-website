@@ -11,9 +11,9 @@ export default function LegalPage({
   return (
     <div className="min-h-screen bg-white font-sans">
       <Navbar />
-      <div className="w-full bg-[#EE802F] py-10 px-6">
-        <div className="max-w-5xl mx-auto">
-          <h1 className="text-3xl font-bold text-white">{title}</h1>
+      <div className="w-full bg-[#ED9235] py-8">
+        <div className="max-w-5xl mx-auto px-6">
+          <h1 className="text-2xl sm:text-3xl font-bold text-white hyphens-auto break-words">{title}</h1>
         </div>
       </div>
       <main className="max-w-5xl mx-auto px-6 py-12 text-sm leading-relaxed text-stone-700 space-y-4 break-words">
